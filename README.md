@@ -12,6 +12,7 @@ Other useful course-related links:
 ## Python resources
 * Cheatsheets for Pandas & Jupyterlab are in Intro to Python folder.  
 * Plotnine gallery for the python users - https://plotnine.org/gallery/
+* Alternative to native Python Notebook install on your PC is Anaconda - https://anaconda.com/app/. 
 ## Generic resources
 * Example datasets (as alternative/in addition to course ones ) https://www.kaggle.com/datasets
 * More data sets https://archive.ics.uci.edu/datasets
