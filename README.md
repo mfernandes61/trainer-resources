@@ -9,6 +9,7 @@ Other useful course-related links:
 * R, Rstudio & Tidyverse Cheatsheets - https://posit.co/resources/cheatsheets/    
 * R Graph gallery - https://r-graph-gallery.com/
 * Similar goal to R graph gallery (and can complement it) R charts - https://r-charts.com/
+* For an alternative to installing Rstudio on your machine go to posit.cloud in your browser and sign up using a google account (or Raven account if Cambridge) - the free tier can run all the course code. Details on getting data files into this environment are here https://mfernandes61.github.io/Using_posit_cloud/    
 ## Python resources
 * Cheatsheets for Pandas & Jupyterlab are in Intro to Python folder.  
 * Plotnine gallery for the python users - https://plotnine.org/gallery/
