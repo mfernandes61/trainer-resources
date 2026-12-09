@@ -14,7 +14,8 @@ Other useful course-related links:
 * Cheatsheets for Pandas & Jupyterlab are in Intro to Python folder.  
 * Plotnine gallery for the python users - https://plotnine.org/gallery/
 * Python plot gallery (similar to R one) - https://python-graph-gallery.com/#gallery
-* Alternative to native Python Notebook install on your PC is Anaconda - https://anaconda.com/app/. 
+* Alternative to native Python Notebook install on your PC is Anaconda - https://anaconda.com/app/.
+  NB In order to install plotnine you may need to add & run a cell with ! conda install -c conda-forge plotnine -y 
 ## Generic resources
 * Example datasets (as alternative/in addition to course ones ) https://www.kaggle.com/datasets
 * More data sets https://archive.ics.uci.edu/datasets
